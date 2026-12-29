@@ -1,0 +1,24 @@
+{
+  "title": "Whole-Line Rigorous Computer-Assisted Proofs of the 1D Hou-Luo Backward Self-Similar Blow-Up Hierarchy B4 to B8 and a Complex-Conjugate Unstable Eigenpair Around True W*_8",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Rigorous whole-line computer-assisted proofs (CAPs) using physical-coordinate cubic Legendre panel projections, second-primitive adjoint smoothing, and python-flint Arb/Acb ball arithmetic for: (1) six distinct positive smooth backward self-similar blow-up profiles B3 to B8 of the 1D Hou-Luo model on R (extending certified branches from B3 through B8 with certified uniqueness radii r* and pairwise disjoint speed enclosures c_8 < c_7 < c_6 < c_5 < c_4 < c_3), and (2) an algebraically simple complex-conjugate unstable eigenpair (lambda_8, conj(lambda_8)) of the linearization around the true certified profile W*_8 in B(Wbar_8, 6.8755e-27), with Re(lambda_8) in [0.5871924599921775, 0.5871924599921808] and Im(lambda_8) in [0.0222821035804152, 0.0222821035804184] > 0.02228210358 > 0, separated from all five real symmetry modes by at least 0.41340846, establishing ind(B_8) >= 2. Also includes a conditional non-compactness obstruction analysis for the standard linearized fixed-point operator of 2D half-plane Incompressible Porous Media (IPM) self-similar profiles, exact-rational and 420-bit Arb/Acb raw-panel verification scripts, compressed raw panel polynomial data, and reproducible publication figures.",
+  "keywords": [
+    "computer-assisted proof",
+    "1D Hou-Luo model",
+    "backward self-similar blow-up",
+    "unstable self-similar singularities",
+    "complex-conjugate unstable eigenpair",
+    "radii polynomial",
+    "ball arithmetic",
+    "FLINT Arb Acb",
+    "Legendre panel projection",
+    "2D incompressible porous media"
+  ]
+}
