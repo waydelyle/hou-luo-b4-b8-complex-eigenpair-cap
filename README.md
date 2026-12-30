@@ -1,9 +1,9 @@
 # Whole-Line Rigorous Computer-Assisted Proofs of the 1D Hou-Luo Backward Self-Similar Blow-Up Hierarchy B4 to B8 and a Complex-Conjugate Unstable Eigenpair Around True W*_8
 
-This repository contains the certificates, compressed raw high-precision panel polynomials, unified mathematical proof, independent verification scripts, and reproducible figures for:
+This repository contains the production sources, seeds, intermediate bounds, IPM diagnostics, certificates, compressed raw high-precision panel polynomials, unified mathematical proof, independent verification scripts, and reproducible figures for:
 
 1. **Theorem 1 (Backward self-similar blow-up profiles `B3` to `B8` on `R`):** Six distinct positive $C^\infty(\mathbb R)$ backward self-similar blow-up solutions $(W_j^*, \Theta_j^*, c_j)$ of the 1D Hou-Luo model on the whole real line, certified using physical-coordinate cubic Legendre panel projections, second-primitive adjoint smoothing, and FLINT Arb ball arithmetic (`B3` as a control matching our prior hat-projection hierarchy, plus five newly certified higher branches `B4`, `B5`, `B6`, `B7`, and `B8`).
-2. **Theorem 2 (Complex-conjugate unstable eigenpair around true `W*_8`):** An algebraically simple complex-conjugate unstable eigenpair $(\lambda_8, \overline{\lambda_8})$ of the linearization $\mathcal L_{W_8^*}$ around the **true certified profile** $W_8^* \in B(\bar W_8, 6.8755 \times 10^{-27})$, strictly separated from all five real symmetry modes and establishing $\operatorname{ind}(B_8) \ge 2$. To our knowledge, this is the first rigorous computer-assisted proof of a complex-conjugate unstable eigenpair around a **smooth backward (blow-up) 1D Hou-Luo self-similar profile**.
+2. **Theorem 2 (Complex-conjugate unstable eigenpair around true `W*_8`):** An algebraically simple complex-conjugate unstable eigenpair $(\lambda_8, \overline{\lambda_8})$ of the linearization $\mathcal L_{W_8^*}$ around the **true certified profile** $W_8^* \in B(\bar W_8, 6.8755 \times 10^{-27})$, strictly separated from five real comparison values and establishing $\operatorname{ind}(B_8) \ge 2$. To our knowledge, this is the first rigorous computer-assisted proof of a complex-conjugate unstable eigenpair around a **smooth backward (blow-up) 1D Hou-Luo self-similar profile**.
 3. **Proposition 3 (2D half-plane IPM conditional non-compactness obstruction, honest null result):** No 2D Incompressible Porous Media (IPM) computer-assisted proof is claimed. We establish a conditional non-compactness obstruction for the standard linearized fixed-point operator $T_0 = (V\cdot\nabla - \lambda)^{-1}(-u[\cdot]\cdot\nabla H)$ via **the source-operator symbol restricted to the characteristic set**, $m_0 = \lambda H V_2 / |V|^2$, accompanied by an interior-window numerical diagnostic for the conjectural symbol-absorbed operator $\widetilde T$ (Claim 6.2, unproved).
 
 Full mathematical statements, derivations, and scope boundaries are in [paper/unified_theorems_and_proof.md](paper/unified_theorems_and_proof.md).
@@ -14,7 +14,9 @@ Full mathematical statements, derivations, and scope boundaries are in [paper/un
 
 ### Theorem 1: 1D Hou-Luo Backward Self-Similar Profiles (`B3` to `B8`)
 
-All six profiles satisfy $W_j^* > 0$ on $(0, \infty)$ (each with one maximum of $W_j^*$ and one trough of $V_j^*$), belong to $C^\infty(\mathbb R)$, and have pairwise disjoint scaling-exponent intervals $c_8 < c_7 < c_6 < c_5 < c_4 < c_3$ separated by at least `0.011705`. Each `r*` below is a **certified uniqueness radius** around the explicit panel center $\bar W_j$.
+All six profiles satisfy $W_j^* > 0$ on $(0, \infty)$, belong to $C^\infty(\mathbb R)$, and have pairwise disjoint scaling-exponent intervals $c_8 < c_7 < c_6 < c_5 < c_4 < c_3$ separated by at least `0.011705`. Each `r*` below is a **certified uniqueness radius** around the explicit panel center $\bar W_j$.
+
+The numerical centers each show one maximum of $W$ and one trough of $V$ on the positive half-line. The weighted sup-norm balls do not certify these counts of extrema.
 
 | Branch | Dim `N` | Outward Enclosure of `c_j` | `Y_0` upper | `Z_1` upper | `r_0` | Certified Uniqueness Radius `r*` | `inf V >=` |
 |---|---:|---|---:|---:|---:|---:|---:|
@@ -35,7 +37,9 @@ Certified in `flint.acb` around the **true** profile $W_8^*$ (`r_0(B8) = 6.87546
   - Full 30-digit certificate interval: `[0.587192459992177593352339481195, 0.587192459992180767603971469160]`
 - **Outward imaginary enclosure (16 digits):** `Im(lambda_8) in [0.0222821035804152, 0.0222821035804184]` (`> 0.02228210358 > 0`)
   - Full 30-digit certificate interval: `[0.022282103580415215419549665834, 0.022282103580418389671181653799]`
-- **Strict separation from all five real symmetry modes (`0`, `c_8/2 - 1`, `c_8 - 2`, `1`, `c_8`):** minimum distance `> 0.41340846`, certifying algebraic simplicity in $\mathcal E$ and $\operatorname{ind}(B_8) \ge 2$.
+- **Strict separation from five real comparison values (`0`, `c_8/2 - 1`, `c_8 - 2`, `1`, `c_8`):** minimum distance `> 0.41340846`, supporting the lower bound $\operatorname{ind}(B_8) \ge 2$.
+
+With $U_f(0)=0$, the normalized operator has spatial translation eigenvalue $c/2-1$. The unnormalized translation mode has value $c$. Checking separation from $c$ as well is a conservative extra test.
 
 ---
 
@@ -51,11 +55,13 @@ Certified in `flint.acb` around the **true** profile $W_8^*$ (`r_0(B8) = 6.87546
 
 ## Prior Art and Companion Repositories
 
+- The author's [numerical study](https://github.com/waydelyle/hou-luo-unstable-blowup-hierarchy) ([doi:10.5281/zenodo.25756826](https://doi.org/10.5281/zenodo.25756826)) identified the B1 to B8 hierarchy and the B8 complex pair numerically. This work rigorously certifies B3 through B8 and the pair around the true B8 profile.
 - **Companion 1D Hou-Luo CAP repositories:**
   - First unstable branch `B1`: [waydelyle/hou-luo-b1-rigorous-cap](https://github.com/waydelyle/hou-luo-b1-rigorous-cap)
   - Unstable hierarchy `B1` to `B3` and real unstable eigenpairs (hat projection): [waydelyle/hou-luo-unstable-hierarchy-cap](https://github.com/waydelyle/hou-luo-unstable-hierarchy-cap) (Zenodo DOI: `10.5281/zenodo.25765631`)
 - **Related literature:**
-  - Chen, Hou, and Huang (`arXiv:2308.01528`): Rigorous CAP of the stable ground-state 1D Hou-Luo blow-up profile (`B0`).
+  - Chen, Hou, and Huang (Ann. PDE, 2022, [arXiv:2106.05422](https://arxiv.org/abs/2106.05422)) proved stable ground-state blow-up for the 1D Hou-Luo model by computer-assisted analysis.
+  - Huang, Qin, Wang, and Wei ([arXiv:2308.01528](https://arxiv.org/abs/2308.01528)) gave an analytic proof of exact self-similar finite-time blowup of the Hou-Luo model with smooth profiles.
   - Huang and Li (`arXiv:2611.37084`): Analytic finite-codimension stability proof of asymptotically self-similar blow-up for gCLM and 1D Hou-Luo from compactly supported smooth data.
   - Chen, Huang, and Li (`arXiv:2604.01868`): Numerical study of singular self-similar blow-up profiles in 1D Hou-Luo and 2D Boussinesq.
   - Xu (`arXiv:2607.19762`): Spectral analysis of self-similar collapse in the Constantin-Lax-Majda equation.
@@ -68,7 +74,7 @@ Certified in `flint.acb` around the **true** profile $W_8^*$ (`r_0(B8) = 6.87546
 
 ## Independent Verification
 
-Install dependencies (`python-flint`, `numpy`, `matplotlib`, `Pillow`):
+Use Python 3.11 or newer with assertions enabled. The reference environment used Python 3.14.8, python-flint 0.9.0, NumPy 2.6.0, SciPy 1.18.1 and SymPy 1.14.0. Install the dependencies from the repository root.
 
 ```bash
 pip install -r requirements.txt
@@ -87,18 +93,47 @@ python3 verification/verify_chebyshev_cap.py --self-test
 python3 verification/verify_raw_residuals.py
 ```
 
-This independently recomputes global moments (`c_3..c_8`, `lambda_8`) and physical-space ODE and Hilbert transform residuals directly from the compressed high-precision panel polynomials in `certificates/panels/`, confirming residuals `<= 1.6e-39` vorticity, `<= 1.8e-35` density, and `<= 7.8e-36` eigenfunction on the default 20-point stratified check (`<= 4.1e-42` vorticity, `<= 4.9e-41` density, and `<= 5.5e-36` eigenfunction on the 40-point benchmark), while strictly rejecting corrupted panel coefficients.
+This verifier recomputes the global moments and evaluates the ODE and Hilbert transform residuals from the compressed polynomials. It also tests two deliberate coefficient corruptions. The default 20 stratified points per target (seed `20261229`) give displayed maxima (three significant digits) of vorticity `<= 1.53e-39`, density `<= 1.76e-35`, and eigenfunction `<= 7.72e-36`. These sampled residuals are point diagnostics. They do not bound $Y_0$ globally.
 
-### 3. Reproducing Figures and Verifying File Checksums
+### 3. Replaying the bounds
 
 ```bash
-python3 figures/make_figures.py
-shasum -a 256 -c SHA256SUMS
+cap/replay_bounds.sh
 ```
 
-### Explicit Verification Caveat
+The script checks all 25 source hashes across the seven certificates, all seven high-precision seeds, and the intermediate JSON files, manifests and receipts in `cap/`. The files in `certificates/panels/*.json.gz` decompress to the exact six `panels.json` files and one `pair.json` in a temporary directory. The replay runs `adaptive/second.py --replay` and both exporters. It compares the complete output certificates byte for byte, including `Y0`, `Z0`, `Z1_total`, `Z2`, `r0`, `r_star` and every enclosure.
 
-Running `verification/verify_chebyshev_cap.py` alone checks all exact-rational and 80-digit Arb/Acb Radii-Polynomial inequalities, domain invariants, pairwise branch disjointness, symmetry-mode separation, single-panel ODE witnesses, and SHA-256 profile linking. It does **not** by itself recompute the full global operator bounds $Y_0, Z_1, Z_2$ from scratch; those bounds are established through the accompanying mathematical proof in [paper/unified_theorems_and_proof.md](paper/unified_theorems_and_proof.md) together with the full operator construction and the 420-bit Arb/Acb raw-panel ODE/Hilbert residual verification in `verification/verify_raw_residuals.py` (`<= 4.1e-42` vorticity, `<= 4.9e-41` theta, `<= 5.5e-36` eigenfunction).
+For a single certificate, append `--target b3` (or `b4` through `b8`, or `hopf`). The standalone `hopf` check reads the published B8 certificate. The default run uses the freshly replayed B8 certificate.
+
+Scalar replay starts from the stored row estimates. It uses the recorded digests of the omitted inverses to check consistency across stages. Only a full rebuild computes the inverses and verifies their bytes and the estimates derived from them.
+
+### 4. Full production rebuild
+
+```bash
+cd cap && ./prove_all.sh
+```
+
+The seven `inv.npy` approximate inverses (about 787 MiB total) are excluded from Git. A clean rebuild from the 25 sources and seven seeds takes about 20 to 30 minutes on the reference machine. It runs the audit, fault tests and public verifier and prints the directory containing the rebuilt proof. The scripts use `python3` unless `PYTHON` selects another interpreter.
+
+From `cap/`, `./replay.sh` runs the scalar replay. Both `./replay.sh full` and `./prove_all.sh compare` rebuild in temporary storage and discard the results. B3 through B8 must match byte for byte. BLAS runs can differ by about `1e-10` in the floating-point proposal `hopf/inv.npy`, changing dependent hashes. The complex certificate must pass both verifiers and the provenance audit and reproduce the certified speed and eigenvalue enclosures exactly.
+
+### 5. IPM diagnostics, figures and checksums
+
+From the repository root, run the two floating-point diagnostics in a fresh directory to preserve the reference outputs in `diagnostics/`. The probe records elapsed times, which vary by run.
+
+```bash
+shasum -a 256 -c SHA256SUMS
+root=$PWD
+out=$(mktemp -d)
+(cd "$out" && python3 "$root/diagnostics/ipm_gate2.py" && python3 "$root/diagnostics/ipm_probe.py")
+python3 figures/make_figures.py
+```
+
+### Verification scope and provenance
+
+`verification/verify_chebyshev_cap.py` checks the radii inequalities, domain invariants, branch disjointness, symmetry separation, center witnesses and profile link. The global estimates require the analysis in [Sections 3 to 8](paper/unified_theorems_and_proof.md), [profile derivation](cap/derivation.md), [eigenpair derivation](cap/hopf/derivation_hopf.md) and production calculations.
+
+The seven `certificates/*.json` files are unchanged from v1.0.0 (`9a08e09`). Their `verifier_sha256` identifies the original production verifier in `cap/frozen/verify_chebyshev_cap.py` (`3c6175d076b5f9dc38b75ed1b6e6ff6718120f1b1029f147c97b3ceacd195a1d`). The separate public verifier at that commit had SHA-256 `f11d05da3dea345c2763705b3ed7a2695b9abb634ab38356c0d487394d57753d`. Version 1.0.1 tightens its two center-witness tests (lines 229 and 235) to compare the residual balls' upper endpoints with the claimed bounds using `.upper()`.
 
 ---
 

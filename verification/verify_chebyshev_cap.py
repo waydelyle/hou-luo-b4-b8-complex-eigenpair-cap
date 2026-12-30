@@ -226,13 +226,13 @@ def verify_center_witness(witness: dict) -> list[str]:
         omega = X / (arb(1) + arb(4) * X * X) ** (arb(5) / arb(8))
         res_W = abs(W_val + V_val * W_s - Q_val) / omega
         res_P = abs(V_val * (P_val + P_s) - lam_val * P_val) / omega
-        if not (res_W.lower() <= claimed_res):
+        if not (res_W.upper() <= claimed_res):
             errs.append(
                 f"Witness W-ODE residual {res_W} exceeds claimed_residual_upper {claimed_res}"
             )
         if "claimed_P_residual_upper" in witness:
             claimed_p = to_arb_upper(witness["claimed_P_residual_upper"])
-            if not (res_P.lower() <= claimed_p):
+            if not (res_P.upper() <= claimed_p):
                 errs.append(
                     f"Witness P-ODE residual {res_P} exceeds claimed_P_residual_upper {claimed_p}"
                 )

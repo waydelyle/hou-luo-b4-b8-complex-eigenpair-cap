@@ -1,0 +1,146 @@
+{
+  "scope": "Empirical interior window only. Exact half-plane Darcy background with harmonic strain and vertical characteristic flow. No branch or global compactness claim.",
+  "lam": 0.472129736156,
+  "p": 0.16035602180987701,
+  "projection": "Fourier |k|<=J and J equal piecewise constant cells on 1<y<2. Unit L2 inputs on 1.25<y<1.75. Retarded transport inlet at y=1.",
+  "runs": [
+    {
+      "n": 128,
+      "kmax": 128,
+      "extra_k": [
+        256,
+        512,
+        1024
+      ],
+      "infinite_frequency_original": 0.013725947083171368,
+      "table": [
+        {
+          "cutoff": 4,
+          "original": 0.01376638187942138,
+          "original_k": 18,
+          "absorbed": 0.002705860623282618,
+          "absorbed_k": 5,
+          "reversed_sign": 0.027262925811779488,
+          "reversed_sign_k": 19
+        },
+        {
+          "cutoff": 8,
+          "original": 0.01376638187942138,
+          "original_k": 18,
+          "original_rate": 0.0,
+          "absorbed": 0.0015117438881069188,
+          "absorbed_k": 9,
+          "absorbed_rate": 0.8398737828914647,
+          "reversed_sign": 0.027262925811779488,
+          "reversed_sign_k": 19,
+          "reversed_sign_rate": 0.0
+        },
+        {
+          "cutoff": 16,
+          "original": 0.01376638187942138,
+          "original_k": 18,
+          "original_rate": 0.0,
+          "absorbed": 0.0008525209167229878,
+          "absorbed_k": 17,
+          "absorbed_rate": 0.8264066098551962,
+          "reversed_sign": 0.027262925811779488,
+          "reversed_sign_k": 19,
+          "reversed_sign_rate": 0.0
+        },
+        {
+          "cutoff": 32,
+          "original": 0.013741577260382786,
+          "original_k": 33,
+          "original_rate": 0.002601829557431906,
+          "absorbed": 0.000464605361708661,
+          "absorbed_k": 33,
+          "absorbed_rate": 0.8757294278517864,
+          "reversed_sign": 0.027246225254942476,
+          "reversed_sign_k": 33,
+          "reversed_sign_rate": 0.0008840281241304467
+        },
+        {
+          "cutoff": 64,
+          "original": 0.013729137515627042,
+          "original_k": 65,
+          "original_rate": 0.001306610289692082,
+          "absorbed": 0.0002446119924165645,
+          "absorbed_k": 65,
+          "absorbed_rate": 0.9255106678757061,
+          "reversed_sign": 0.027236154641723565,
+          "reversed_sign_k": 65,
+          "reversed_sign_rate": 0.0005333402814875102
+        }
+      ]
+    },
+    {
+      "n": 256,
+      "kmax": 128,
+      "extra_k": [
+        256,
+        512,
+        1024
+      ],
+      "infinite_frequency_original": 0.013726389236765954,
+      "table": [
+        {
+          "cutoff": 4,
+          "original": 0.013766725000356687,
+          "original_k": 18,
+          "absorbed": 0.002706519093984399,
+          "absorbed_k": 5,
+          "reversed_sign": 0.027263702607221735,
+          "reversed_sign_k": 19
+        },
+        {
+          "cutoff": 8,
+          "original": 0.013766725000356687,
+          "original_k": 18,
+          "original_rate": 0.0,
+          "absorbed": 0.0015124112257403272,
+          "absorbed_k": 9,
+          "absorbed_rate": 0.8395881032757302,
+          "reversed_sign": 0.027263702607221735,
+          "reversed_sign_k": 19,
+          "reversed_sign_rate": 0.0
+        },
+        {
+          "cutoff": 16,
+          "original": 0.013766725000356687,
+          "original_k": 18,
+          "original_rate": 0.0,
+          "absorbed": 0.000853502915657042,
+          "absorbed_k": 17,
+          "absorbed_rate": 0.8253824759812686,
+          "reversed_sign": 0.027263702607221735,
+          "reversed_sign_k": 19,
+          "reversed_sign_rate": 0.0
+        },
+        {
+          "cutoff": 32,
+          "original": 0.0137419647485869,
+          "original_k": 33,
+          "original_rate": 0.0025971067624193296,
+          "absorbed": 0.00046634058825370794,
+          "absorbed_k": 33,
+          "absorbed_rate": 0.8720120806263063,
+          "reversed_sign": 0.027247040248329673,
+          "reversed_sign_k": 33,
+          "reversed_sign_rate": 0.0008819803962485771
+        },
+        {
+          "cutoff": 64,
+          "original": 0.013729543469902369,
+          "original_k": 65,
+          "original_rate": 0.0013046330211176826,
+          "absorbed": 0.0002476546694405974,
+          "absorbed_k": 65,
+          "absorbed_rate": 0.9130541783053524,
+          "reversed_sign": 0.027236988152058682,
+          "reversed_sign_k": 65,
+          "reversed_sign_rate": 0.0005323435153754258
+        }
+      ]
+    }
+  ]
+}
