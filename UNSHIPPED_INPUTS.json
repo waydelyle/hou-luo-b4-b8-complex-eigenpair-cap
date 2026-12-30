@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "description": "Derived Chebyshev inverse matrix intermediates (b3..b8 and hopf inv.npy, 787 MiB total) intentionally omitted from git storage and fully regenerable from shipped sources via bash cap/prove_all.sh.",
+  "inputs": [
+    {
+      "path": "b3/inv.npy",
+      "sha256": "024ec456f775a7634834ad6b03f29e01f2b65c3c68ee5e8a8e48f162ee48a90e",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    },
+    {
+      "path": "b4/inv.npy",
+      "sha256": "63d27355dce162136275c9afe47a275d59927a192f925f2a1f7c68c9ea9b9b74",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    },
+    {
+      "path": "b5/inv.npy",
+      "sha256": "9e580cd05311729aad8bdf7c93617ad374e5f2b08c45f28915299b8fbbd003a4",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    },
+    {
+      "path": "b6/inv.npy",
+      "sha256": "6665c9211eecf5fdae743609dfbb8008251b389ab066d728faae80e14263b1eb",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    },
+    {
+      "path": "b7/inv.npy",
+      "sha256": "93659fe831d67026872d3f7cc982171f4843fdd6b8c7a903f745a5acca429921",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    },
+    {
+      "path": "b8/inv.npy",
+      "sha256": "efbc9a43b4a89697b1dfdd1d4a23887aa3895431e3034b7338e72e328cc16dc9",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    },
+    {
+      "path": "hopf/inv.npy",
+      "sha256": "92ac09c9dff92701e980eb2d5a29362bb040da2f1e9265f64c052dbcb3b4bc0b",
+      "reason": "787 MiB derived Chebyshev inverse matrix intermediates omitted from git storage by design; fully regenerable from shipped sources.",
+      "regeneration_command": "bash cap/prove_all.sh"
+    }
+  ]
+}
